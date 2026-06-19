@@ -1,0 +1,10 @@
+# what i did today
+# i have studied docker basics today 
+# how to write a dockerfile what are the instructions inside 
+# Went through few interview questions as well regarding docker
+# studied differences between CMD ENTRYPOINT and RUN
+# wrote a basic dockerfile where i understood each line by line code
+
+#Plan for tomorrow 
+
+# Will try to create more basic dockerfiles with different base images and different languages like JS, Python etc.  
